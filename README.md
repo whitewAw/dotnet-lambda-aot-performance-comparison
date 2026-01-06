@@ -3,14 +3,17 @@
 
 [![Stand With Ukraine](https://img.shields.io/badge/Stand_With-Ukraine-FFD500?labelColor=005BBB)](https://github.com/vshymanskyy/StandWithUkraine/blob/main/docs/README.md)
 [![Developed by](https://img.shields.io/badge/Developed_by-Alex_%28Oleksandr%29_Shevchenko-0066CC?logo=github)](https://github.com/whitewAw)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Demo-00d4ff?logo=github)](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/)
 
 ---
 
 ## 🎬 Interactive Presentation
 
-> **📊 [View the Interactive Slide Presentation](docs/NativeAOT-Presentation.html)** - Open in your browser for a full visual presentation with charts, comparisons, and code examples.
+> **🌐 [View Live on GitHub Pages](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/)** - Landing page with all presentation materials.
 >
-> **📈 [View Performance Charts](docs/performance-charts.html)** - Interactive charts showing all benchmark results.
+> **📊 [Interactive Slide Presentation](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/NativeAOT-Presentation.html)** - Full visual presentation with charts, comparisons, and code examples.
+>
+> **📈 [Performance Charts](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/performance-charts.html)** - Interactive charts showing all benchmark results.
 
 ---
 
@@ -809,7 +812,7 @@ AOT .NET 10:         ████████ 42-48 MB ⚡ (LOWEST)
 ### Key Performance Insights
 
 **Cold Start Performance:**
-- AOT delivers **sub-second cold starts** across all .NET versions (940-1447ms)
+- AOT delivers **sub-zero cold starts** across all .NET versions (940-1447ms)
 - Regular .NET takes **6.7 seconds**, making it unsuitable for latency-sensitive APIs
 - ReadyToRun provides **34% improvement** over Regular (4.4s vs 6.7s)
 - AOT is **4-7× faster** than ReadyToRun, **6-7× faster** than Regular
