@@ -6,6 +6,14 @@
 
 ---
 
+## 🎬 Interactive Presentation
+
+> **📊 [View the Interactive Slide Presentation](docs/NativeAOT-Presentation.html)** - Open in your browser for a full visual presentation with charts, comparisons, and code examples.
+>
+> **📈 [View Performance Charts](docs/performance-charts.html)** - Interactive charts showing all benchmark results.
+
+---
+
 ## 📋 Table of Contents
 
 1. [Introduction & Objectives](#introduction--objectives)
@@ -1157,6 +1165,12 @@ context.Logger.LogInformation($"AWS API: {sw.ElapsedMilliseconds}ms");
 ---
 
 ## 📚 Additional Resources
+
+### This Repository
+- **[Interactive Slide Presentation](docs/NativeAOT-Presentation.html)** - Full visual presentation (open in browser)
+- **[Performance Charts](docs/performance-charts.html)** - Interactive benchmark visualizations
+- **[Speaker Script](docs/PRESENTATION_SPEECH.md)** - Detailed speaker notes for presenting
+- **[Presentation Plan](docs/PRESENTATION_PLAN.md)** - Slide-by-slide outline and timing
 
 ### Microsoft Documentation
 - [Native AOT Deployment](https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/)
