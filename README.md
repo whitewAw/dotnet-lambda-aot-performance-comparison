@@ -3,14 +3,12 @@
 
 [![Stand With Ukraine](https://img.shields.io/badge/Stand_With-Ukraine-FFD500?labelColor=005BBB)](https://github.com/vshymanskyy/StandWithUkraine/blob/main/docs/README.md)
 [![Developed by](https://img.shields.io/badge/Developed_by-Alex_%28Oleksandr%29_Shevchenko-0066CC?logo=github)](https://github.com/whitewAw)
-[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Demo-00d4ff?logo=github)](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Demo-00d4ff?logo=github)](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/performance-charts.html)
 
 ---
 
 ## 🎬 Interactive Presentation
 
-> **🌐 [View Live on GitHub Pages](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/)** - Landing page with all presentation materials.
->
 > **📊 [Interactive Slide Presentation](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/NativeAOT-Presentation.html)** - Full visual presentation with charts, comparisons, and code examples.
 >
 > **📈 [Performance Charts](https://whitewaw.github.io/dotnet-lambda-aot-performance-comparison/performance-charts.html)** - Interactive charts showing all benchmark results.
